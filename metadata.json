@@ -1,0 +1,7 @@
+{
+  "name": "ReelMind",
+  "description": "An intelligent content companion that transforms saved social media posts into actionable, searchable knowledge using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
